@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تیم آذرخش | TEAM AZARAKHSH</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d1b;color:#fff;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;background:#0d1730ee;backdrop-filter:blur(12px);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #25365b;z-index:5}
+.logo{font-weight:bold;font-size:19px;color:#74a5ff;direction:ltr}
+nav{display:flex;gap:18px;font-size:13px;color:#c8d5ef}
+.hero{text-align:center;padding:90px 20px 75px;background:radial-gradient(ellipse at center,#1a3260,transparent 70%)}
+.hero h1{font-size:clamp(35px,8vw,65px);direction:ltr;color:#8ebaff;margin:15px 0}
+.hero p{color:#bdc9df;max-width:650px;margin:auto}
+.btn{display:inline-block;background:linear-gradient(110deg,#638bff,#42d8e5);color:#071020;padding:10px 22px;border-radius:10px;font-weight:bold;margin:10px 5px}
+section{padding:55px 6%;max-width:1150px;margin:auto}
+h2{font-size:26px;color:#8fb6ff}
+.muted{color:#aab7ce;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#111d35;border:1px solid #26385e;border-radius:17px;padding:22px}
+.card h3{margin:8px 0;color:#e4edff}
+.icon{font-size:30px}
+.download{border:1px solid #34518a;background:#142344;border-radius:18px;padding:24px;margin-top:15px}
+footer{text-align:center;padding:25px;color:#9eacc5;border-top:1px solid #26385e;font-size:12px}
+.admin{background:#101c34;border:1px solid #34518a;border-radius:16px;padding:20px;margin-top:18px}
+input,textarea{width:100%;padding:12px;margin:7px 0;background:#080f20;border:1px solid #354b72;border-radius:9px;color:white;font-family:inherit}
+button{cursor:pointer;border:0;border-radius:9px;padding:10px 17px;background:#6c91ff;color:#071020;font-weight:bold;font-family:inherit}
+.small{font-size:11px;color:#9eacc5}
+#adminPanel{display:none}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">⚡ TEAM AZARAKHSH</div>
+<nav>
+<a href="#home">خانه</a>
+<a href="#about">درباره ما</a>
+<a href="#projects">پروژه‌ها</a>
+<a href="#downloads">دانلود</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div>⚡ خلاقیت | فناوری | آینده</div>
+<h1>TEAM AZARAKHSH</h1>
+<h2>تیم آذرخش</h2>
+<p>از یک ایده تا آینده‌ای بی‌نهایت</p>
+<a class="btn" href="#projects">مشاهده پروژه‌ها</a>
+<a class="btn" href="#about">درباره تیم</a>
+</div>
+
+<section id="about">
+<h2>درباره تیم آذرخش</h2>
+<p class="muted">تیم آذرخش با هدف طراحی و توسعه محصولات دیجیتال، نرم‌افزارهای کاربردی و ایده‌های خلاقانه فعالیت می‌کند. ما به آینده فناوری باور داریم.</p>
+<div class="grid">
+<div class="card"><div class="icon">💡</div><h3>ایده‌پردازی</h3><p class="muted">تبدیل ایده‌ها به تجربه‌های دیجیتال.</p></div>
+<div class="card"><div class="icon">💻</div><h3>توسعه نرم‌افزار</h3><p class="muted">ساخت ابزارهای کاربردی.</p></div>
+<div class="card"><div class="icon">🚀</div><h3>نگاه به آینده</h3><p class="muted">حرکت به سوی فناوری‌های تازه.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>پروژه‌های ما</h2>
+<div class="grid" id="projectList">
+<div class="card">
+<div class="icon">📚</div>
+<h3>Focus Student</h3>
+<p class="muted">برنامه‌ای برای برنامه‌ریزی، تمرکز و مدیریت مطالعه دانش‌آموزان.</p>
+<a class="btn" href="#downloads">اطلاعات بیشتر</a>
+</div>
+<div class="card">
+<div class="icon">🌐</div>
+<h3>پروژه‌های آینده</h3>
+<p class="muted">ایده‌های جدید تیم آذرخش در مسیر توسعه.</p>
+</div>
+</div>
+</section>
+
+<section id="downloads">
+<h2>مرکز دانلود</h2>
+<p class="muted">برنامه‌ها و فایل‌های منتشرشده تیم آذرخش.</p>
+<div id="downloadList" class="grid">
+<div class="download">
+<h3>📦 فایل‌های تیم آذرخش</h3>
+<p class="muted">به‌زودی فایل‌های دانلودی اضافه خواهند شد.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>پنل مدیریت</h2>
+<div class="admin">
+<p class="muted">برای مدیریت اطلاعات سایت وارد شوید.</p>
+<input type="password" id="pass" placeholder="رمز مدیریت">
+<button onclick="login()">ورود به پنل</button>
+<div id="adminPanel">
+<hr>
+<h3>افزودن پروژه یا فایل</h3>
+<input id="title" placeholder="نام پروژه یا فایل">
+<textarea id="desc" placeholder="توضیحات"></textarea>
+<input id="url" placeholder="لینک فایل یا پروژه (https://...)">
+<select id="type" style="width:100%;padding:10px;background:#080f20;color:white;border-radius:8px">
+<option value="project">پروژه</option>
+<option value="download">فایل دانلودی</option>
+</select>
+<br><br>
+<button onclick="addItem()">ثبت اطلاعات</button>
+<p class="small">اطلاعات در مرورگر همین دستگاه ذخیره می‌شوند، نه روی سرور.</p>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 TEAM AZARAKHSH<br>
+ساخته‌شده با ⚡ برای آینده
+</footer>
+
+<script>
+const PASSWORD="Azarakhsh1405";
+let items=JSON.parse(localStorage.getItem("azarakhshItems")||"[]");
+
+function login(){
+if(document.getElementById("pass").value===PASSWORD){
+document.getElementById("adminPanel").style.display="block";
+}else alert("رمز اشتباه است");
+}
+
+function addItem(){
+let title=document.getElementById("title").value.trim();
+let desc=document.getElementById("desc").value.trim();
+let url=document.getElementById("url").value.trim();
+let type=document.getElementById("type").value;
+if(!title||!desc){alert("نام و توضیحات را وارد کنید");return}
+if(url&&!/^https?:\/\//i.test(url)){alert("لینک معتبر وارد کنید");return}
+items.push({title,desc,url,type});
+localStorage.setItem("azarakhshItems",JSON.stringify(items));
+document.getElementById("title").value="";
+document.getElementById("desc").value="";
+document.getElementById("url").value="";
+render();
+alert("با موفقیت ذخیره شد");
+}
+
+function render(){
+let projects=items.filter(x=>x.type==="project");
+let downloads=items.filter(x=>x.type==="download");
+document.getElementById("projectList").innerHTML=
+`<div class="card"><div class="icon">📚</div><h3>Focus Student</h3><p class="muted">برنامه‌ای برای تمرکز و مدیریت مطالعه.</p></div>`+
+projects.map(x=>`<div class="card"><div class="icon">💡</div><h3>${escapeHTML(x.title)}</h3><p class="muted">${escapeHTML(x.desc)}</p>${x.url?`<a class="btn" href="${escapeHTML(x.url)}" target="_blank" rel="noopener">مشاهده</a>`:""}</div>`).join("");
+document.getElementById("downloadList").innerHTML=downloads.length?
+downloads.map(x=>`<div class="download"><h3>📦 ${escapeHTML(x.title)}</h3><p class="muted">${escapeHTML(x.desc)}</p>${x.url?`<a class="btn" href="${escapeHTML(x.url)}" target="_blank" rel="noopener">دانلود</a>`:""}</div>`).join("")
+:"<p class='muted'>هنوز فایلی اضافه نشده است.</p>";
+}
+function escapeHTML(s){
+return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+render();
+</script>
+</body>
+</html>
